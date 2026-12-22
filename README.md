@@ -68,7 +68,8 @@ test_api.py    tests for the API
 
 I used Claude to help build this project. It generated the first version of the code and this README, and it walked me through the code line by line.
 
-What I did myself: **[WRITE YOUR OWN ACCOUNT HERE: what you ran, tested, changed and can explain. For example: ran every sample case, checked the schedule by hand, changed X.]**
+What I did myself: I ran the app and tested a sample loan, the edge cases and the CSV export. I went through the EMI calculation line by line with Claude and can explain it.
+
 
 ## Not done / what I would improve
 
