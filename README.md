@@ -21,7 +21,8 @@ FastAPI (input validation), SQLite (no server setup), plain HTML and JavaScript 
 - Limits: tenure up to 360 months, amounts up to ₹10,00,00,000.
 
 ## AI usage
-The code and this README were generated with Claude. [Add what you reviewed, changed or wrote yourself.]
+The code and this README were generated with Claude. 
+I ran the app and tested a sample loan, the edge cases and the CSV export. I went through the EMI calculation line by line with Claude and can explain it.
 
 ## Not done / to improve
 Real authentication, foreclosure, top-up gating, search, pagination.
