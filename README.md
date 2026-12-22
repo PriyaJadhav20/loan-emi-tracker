@@ -66,10 +66,9 @@ test_api.py    tests for the API
 
 ## AI usage
 
-I used Claude to help build this project. It generated the first version of the code and this README, and it walked me through the code line by line.
+I used Claude to help build this project. It generated the first version of the code and this README, and it walked me through the EMI calculation line by line.
 
-What I did myself: I ran the app and tested a sample loan, the edge cases and the CSV export. I went through the EMI calculation line by line with Claude and can explain it.
-
+What I did myself: I ran the app and tested a sample loan and the CSV export. I went through the EMI calculation line by line with Claude and can explain it.
 
 ## Not done / what I would improve
 
